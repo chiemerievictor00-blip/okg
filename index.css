@@ -1,0 +1,92 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  text-decoration: none;
+  list-style: none;
+}
+
+.navbar {
+  display: flex;
+  background-color: orangered;
+  padding: 10px 20px;
+}
+
+.navbar img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50px;
+}
+
+.navbar ul {
+  margin-left: 120%;
+}
+
+navlinks ul {
+  display: flex;
+  gap: 10px;
+  padding: 20px;
+  margin-top: 20px;
+}
+
+navlinks a {
+  color: white;
+  font-weight: bold;
+  font-family: Arial, Helvetica, sans-serif;
+  padding-right: 50px;
+}
+
+.logo {
+  gap: 10px;
+  display: flex;
+  align-items: center;
+}
+
+.logo h2 {
+  color: white;
+  font-weight: bold;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.hero {
+  background:
+    linear-gradient(rgba(0, 0, 0, 0.055), rgba(0, 0, 0, 0.3)),
+    url("./assets/burger.jpg");
+  min-height: 75vh;
+  margin-top: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+.hero h2 {
+  color: black;
+  font-weight: bold;
+  background-color: orangered;
+  padding: 15px 15px;
+  border: 1px solid white;
+  border-radius: 10px;
+}
+
+.hero h5 {
+  color: black;
+  font-weight: bolder;
+  margin-left: 15px;
+  font-size: 16px;
+  background-color: orangered;
+  padding: 15px 15px;
+  border: 1px solid white;
+  border-radius: 10px;
+}
+
+.hero button {
+  background-color: white;
+  font-size: 15px;
+  font-weight: bold;
+  padding: 10px 10px;
+  border-radius: 15px;
+  margin: 15px;
+  border: 1px solid orangered;
+}
